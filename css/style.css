@@ -55,6 +55,7 @@ body::selection{
     border-top: 2px solid black;
     border-bottom: 4px solid black;
     position: relative;
+    overflow: hidden;
 
 }
 .hero-one{
@@ -154,12 +155,10 @@ button:hover {
 img {
     overflow-clip-margin: content-box;
     overflow: clip;
-    /* overflow-x: ;
-    overflow-y: ; */
-}
+
 .hero-two:hover img{
     transform: translate(-5px ,-5px);
-    /* box-shadow:  5px 5px black; */
+}
 }
 .hero-two:hover span{
     transform: translate(0 ,0);
@@ -186,6 +185,7 @@ svg{
     background-color: #F5F5F5;
     padding: 70px 0;
     border-bottom: 5px solid black;
+    overflow: hidden;
 }
 .hidden-div{
     display: flex;
@@ -452,6 +452,7 @@ svg{
     padding-bottom: 40px;
     border-bottom: 4px solid black;
     position: relative;
+    overflow: hidden;
 }
 .third-section img{
     width: 128px;
@@ -609,6 +610,7 @@ background-color: #155DFC;
 .section-four{
     background-color: #F5F5F5;
     padding: 0 21px 50px 21px;
+    overflow: hidden;
 }
 .section-header .left-rotate::after{
     content: "";
